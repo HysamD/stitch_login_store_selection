@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Favorites</title>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13ec5b",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#102216",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="relative flex flex-col min-h-screen">
+<header class="sticky top-0 z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="flex items-center justify-between p-4">
+<button class="flex items-center justify-center w-10 h-10 text-stone-800 dark:text-stone-200">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="flex-1 text-lg font-bold text-center text-stone-900 dark:text-stone-50">Favorites</h1>
+<div class="w-10"></div>
+</div>
+</header>
+<main class="flex-grow p-4">
+<div class="mb-4">
+<h2 class="text-base font-bold text-stone-900 dark:text-stone-50 mb-2">Sort by</h2>
+<div class="flex gap-2 pb-2 overflow-x-auto">
+<button class="px-4 py-2 text-sm font-medium transition rounded-full whitespace-nowrap bg-primary text-black">Price: Low to High</button>
+<button class="px-4 py-2 text-sm font-medium transition bg-primary/20 dark:bg-primary/30 text-stone-800 dark:text-stone-200 rounded-full whitespace-nowrap">Price: High to Low</button>
+<button class="px-4 py-2 text-sm font-medium transition bg-primary/20 dark:bg-primary/30 text-stone-800 dark:text-stone-200 rounded-full whitespace-nowrap">Newest</button>
+</div>
+</div>
+<div class="space-y-3">
+<div class="flex items-center gap-4 p-3 transition bg-white rounded-lg dark:bg-stone-900/50">
+<img alt="Organic Green Tea" class="object-cover w-16 h-16 rounded" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKlRoYZM_MsSqIfoPeuUcN7Su7CHUb0c0w1xYTbi9Xfh0UsHE3t8FSBHbjxpbjswYsEiZechP8vdqYerNF7u9mE4sLW_6GO6fdxdAlSpQPL_DMy46Aq47THx7_RrYbymsj0q11inf7DQyuk0Qh2u4Ki74rE_MvB85a-4eKX2o3EG9BRBL_TAfdsT2yQdWyt0qljULFcgCsdUikePAqQh9mMXdsHzP-Z_0WL3tsOadP_gmdr0GdRTLOEtydMWQQ1EiYTn8BKqM11zM2"/>
+<div class="flex-1">
+<h3 class="font-semibold text-stone-900 dark:text-stone-50">Organic Green Tea</h3>
+<p class="text-sm text-stone-600 dark:text-stone-400">Wholesale: $95.00</p>
+<p class="text-sm font-bold text-primary">$120.00</p>
+</div>
+<button class="flex items-center justify-center w-10 h-10 text-primary">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</div>
+<div class="flex items-center gap-4 p-3 transition bg-white rounded-lg dark:bg-stone-900/50">
+<img alt="Matcha Powder" class="object-cover w-16 h-16 rounded" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXx-HOjPcyJuBI9H4cnbj8xvXWUuPvjTwpZhOptIrZe62Mh6y93rj3tR9nBn9Zd8yili1gesbiiukZB_tOcqz86ZsEPRrK5ourmM15fOB0zc34yi1Z-WiMyS-O5hBL127UJs85E1WGIU6TuCpRMRk-qSpS4cEs53OJk5qnGw_k5I9-RZ_LS3TPHEyihrHxrT2A-Q8KoPcaUXS29I2nHEzESmy1BMX-2pLGZVMP9ba-vdcRJhNyHOiLKE-eEpvYpiT_2LsCUU-gtz7L"/>
+<div class="flex-1">
+<h3 class="font-semibold text-stone-900 dark:text-stone-50">Matcha Powder</h3>
+<p class="text-sm text-stone-600 dark:text-stone-400">Wholesale: $60.00</p>
+<p class="text-sm font-bold text-primary">$80.00</p>
+</div>
+<button class="flex items-center justify-center w-10 h-10 text-primary">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</div>
+<div class="flex items-center gap-4 p-3 transition bg-white rounded-lg dark:bg-stone-900/50">
+<img alt="Herbal Tea Sampler" class="object-cover w-16 h-16 rounded" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAyzjI1vYE9-QmfsZcBLNutZVqVWPJYgHgAeGXgczecyw1P8_hh85ESeBERthweUkBBWlbP5srYH0iJxd9iRyo-fkMKZM1DYEOSHnA1QIeiYl7Gentn-G0ffewQY6LLQdvPIEGBFkuDjRDAHthLre_QgcDzdOkp8bbObC5TR0_nRrq_PUKd7jlEkXmBLg3wbpHFWjIQQsMmsjSHCPPGgaI60ooTUIb6G5ixuqNrNLOdTOv6dvwn8T8F57lhq6hLhv9ECIBaLcf6kalA"/>
+<div class="flex-1">
+<h3 class="font-semibold text-stone-900 dark:text-stone-50">Herbal Tea Sampler</h3>
+<p class="text-sm text-stone-600 dark:text-stone-400">Wholesale: $125.00</p>
+<p class="text-sm font-bold text-primary">$150.00</p>
+</div>
+<button class="flex items-center justify-center w-10 h-10 text-primary">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</div>
+</div>
+</main>
+<footer class="sticky bottom-0 z-10 border-t border-primary/20 dark:border-primary/30 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<nav class="flex justify-around py-2">
+<a class="flex flex-col items-center justify-end w-1/4 gap-1 text-stone-600 dark:text-stone-400" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-xs font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center justify-end w-1/4 gap-1 text-stone-600 dark:text-stone-400" href="#">
+<span class="material-symbols-outlined">category</span>
+<span class="text-xs font-medium">Categories</span>
+</a>
+<a class="flex flex-col items-center justify-end w-1/4 gap-1 text-primary" href="#">
+<span class="material-symbols-outlined">favorite</span>
+<span class="text-xs font-bold">Favorites</span>
+</a>
+<a class="flex flex-col items-center justify-end w-1/4 gap-1 text-stone-600 dark:text-stone-400" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-xs font-medium">Profile</span>
+</a>
+</nav>
+</footer>
+</div>
+
+
+</body></html>

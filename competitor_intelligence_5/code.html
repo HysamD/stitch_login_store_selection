@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Stitch Design</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#11d411",
+              "background-light": "#f6f8f6",
+              "background-dark": "#102210",
+            },
+            fontFamily: {
+              display: ["Manrope"],
+            },
+            borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" },
+          },
+        },
+      };
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings:
+        'FILL' 1,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark text-black dark:text-white">
+<div class="flex flex-col h-screen justify-between">
+<main class="flex-grow overflow-y-auto">
+<header class="sticky top-0 z-10 bg-background-light dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="flex items-center justify-between p-4">
+<button class="flex items-center justify-center w-10 h-10">
+<span class="material-symbols-outlined text-black dark:text-white">arrow_back_ios_new</span>
+</button>
+<h1 class="text-lg font-bold">Competitor Intelligence</h1>
+<div class="w-10"></div>
+</div>
+</header>
+<div class="p-4 space-y-6">
+<div>
+<h2 class="text-base font-semibold mb-3">SKU Presence</h2>
+<div class="space-y-4">
+<input class="w-full h-12 bg-white dark:bg-black/20 border border-gray-200 dark:border-primary/40 rounded-lg px-4 focus:ring-primary focus:border-primary" id="sku-name" placeholder="Enter Competitor SKU Name" type="text"/>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div>
+<label class="block text-sm font-medium mb-2" for="price">Price</label>
+<div class="relative">
+<span class="absolute inset-y-0 left-0 flex items-center pl-3 text-black/50 dark:text-white/50">$</span>
+<input class="w-full h-12 bg-white dark:bg-black/20 border border-gray-200 dark:border-primary/40 rounded-lg pl-7 pr-4 focus:ring-primary focus:border-primary" id="price" placeholder="0.00" type="text"/>
+</div>
+</div>
+<div>
+<label class="block text-sm font-medium mb-2" for="display-type">Display</label>
+<select class="w-full h-12 bg-white dark:bg-black/20 border border-gray-200 dark:border-primary/40 rounded-lg px-3 appearance-none focus:ring-primary focus:border-primary bg-no-repeat" id="display-type" style="background-image: url('data:image/svg+xml,%3csvg xmlns=%27http://www.w3.org/2000/svg%27 fill=%27none%27 viewBox=%270 0 20 20%27%3e%3cpath stroke=%27%2311d411%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27 stroke-width=%271.5%27 d=%27M6 8l4 4 4-4%27/%3e%3c/svg%3e'); background-position: right 0.75rem center; background-size: 1.5em 1.5em;">
+<option>Shelf</option>
+<option>End Cap</option>
+<option>Bin</option>
+</select>
+</div>
+</div>
+<div>
+<h2 class="text-base font-semibold mb-3">Capture Evidence</h2>
+<div class="flex items-center space-x-3">
+<button class="flex items-center justify-center w-16 h-16 rounded-full bg-primary/20 text-primary">
+<span class="material-symbols-outlined !text-4xl">photo_camera</span>
+</button>
+<input class="flex-grow h-12 bg-white dark:bg-black/20 border border-gray-200 dark:border-primary/40 rounded-lg px-4 focus:ring-primary focus:border-primary" placeholder="Add a quick note..."/>
+<button class="flex items-center justify-center w-12 h-12 rounded-full bg-primary/20 text-primary">
+<span class="material-symbols-outlined !text-2xl">add</span>
+</button>
+</div>
+</div>
+<div class="pt-8">
+<button class="w-full h-14 bg-primary text-white font-bold rounded-xl text-center">Save</button>
+</div>
+</div>
+</main>
+<footer class="sticky bottom-0 bg-background-light dark:bg-background-dark border-t border-primary/20 dark:border-primary/40 pb-safe">
+<nav class="flex justify-around p-2">
+<a class="flex flex-col items-center gap-1 p-2 text-primary/50 dark:text-primary/70" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-xs font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 p-2 text-primary" href="#">
+<span class="material-symbols-outlined">qr_code_scanner</span>
+<span class="text-xs font-medium">Products</span>
+</a>
+<a class="flex flex-col items-center gap-1 p-2 text-primary/50 dark:text-primary/70" href="#">
+<span class="material-symbols-outlined">photo_library</span>
+<span class="text-xs font-medium">Photos</span>
+</a>
+<a class="flex flex-col items-center gap-1 p-2 text-primary/50 dark:text-primary/70" href="#">
+<span class="material-symbols-outlined">bar_chart</span>
+<span class="text-xs font-medium">Reports</span>
+</a>
+</nav>
+</footer>
+</div>
+
+</body></html>

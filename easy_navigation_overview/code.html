@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#13ec5b",
+            "background-light": "#f6f8f6",
+            "background-dark": "#102216",
+          },
+          fontFamily: {
+            "display": ["Manrope"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<title>Merchandising App</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="relative flex h-auto min-h-screen w-full flex-col justify-between overflow-x-hidden">
+<div class="flex-grow">
+<header class="sticky top-0 z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="flex items-center p-4">
+<div class="w-12"></div>
+<h1 class="flex-1 text-center text-lg font-bold">Merchandising App</h1>
+<div class="w-12 text-right">
+<button class="p-2">
+<span class="material-symbols-outlined">
+                settings
+              </span>
+</button>
+</div>
+</div>
+</header>
+<main class="p-4">
+<h2 class="text-xl font-bold mb-4">Quick Access</h2>
+<div class="grid grid-cols-2 gap-4">
+<a class="flex flex-col items-center justify-center gap-2 p-4 bg-white/5 dark:bg-black/10 rounded-lg border border-white/10 dark:border-black/20 hover:bg-primary/10 transition-colors" href="#">
+<span class="material-symbols-outlined text-4xl text-primary">home</span>
+<span class="font-semibold text-center">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-2 p-4 bg-white/5 dark:bg-black/10 rounded-lg border border-white/10 dark:border-black/20 hover:bg-primary/10 transition-colors" href="#">
+<span class="material-symbols-outlined text-4xl text-primary">barcode_scanner</span>
+<span class="font-semibold text-center">Products</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-2 p-4 bg-white/5 dark:bg-black/10 rounded-lg border border-white/10 dark:border-black/20 hover:bg-primary/10 transition-colors" href="#">
+<span class="material-symbols-outlined text-4xl text-primary">campaign</span>
+<span class="font-semibold text-center">Promotions</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-2 p-4 bg-white/5 dark:bg-black/10 rounded-lg border border-white/10 dark:border-black/20 hover:bg-primary/10 transition-colors" href="#">
+<span class="material-symbols-outlined text-4xl text-primary">monitoring</span>
+<span class="font-semibold text-center">Reports</span>
+</a>
+</div>
+</main>
+</div>
+<footer class="sticky bottom-0 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm border-t border-white/10 dark:border-black/20">
+<nav class="flex justify-around p-2">
+<a class="flex flex-col items-center justify-center gap-1 p-2 rounded-full w-20 text-primary" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-xs font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 p-2 rounded-full w-20 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">barcode_scanner</span>
+<span class="text-xs font-medium">Products</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 p-2 rounded-full w-20 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">campaign</span>
+<span class="text-xs font-medium">Promotions</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 p-2 rounded-full w-20 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">monitoring</span>
+<span class="text-xs font-medium">Reports</span>
+</a>
+</nav>
+<div class="h-safe-area-bottom"></div>
+</footer>
+</div>
+
+</body></html>

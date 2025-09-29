@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Manrope%3Awght%40400%3B500%3B700%3B800&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#13ec5b",
+              "background-light": "#f6f8f6",
+              "background-dark": "#102216",
+            },
+            fontFamily: {
+              "display": ["Manrope"],
+            },
+            borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+          },
+        },
+      }
+    </script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<header class="flex items-center justify-between p-4 bg-background-light dark:bg-background-dark sticky top-0 z-10">
+<button class="text-slate-800 dark:text-white">
+<span class="material-symbols-outlined">
+            arrow_back
+          </span>
+</button>
+<h1 class="text-lg font-bold text-slate-800 dark:text-white flex-1 text-center">Pricing Trends</h1>
+<div class="w-8"></div>
+</header>
+<main class="flex-1 px-4 py-6">
+<h2 class="text-lg font-bold text-slate-800 dark:text-white mb-6">Competitor SKU: Organic Milk</h2>
+<div class="rounded-lg bg-primary/10 dark:bg-primary/20 p-4 mb-8">
+<p class="text-base font-medium text-slate-600 dark:text-slate-300">Price Over Time</p>
+<p class="text-[32px] font-bold text-slate-800 dark:text-white truncate">$3.49</p>
+<div class="flex items-center gap-2">
+<p class="text-sm font-medium text-slate-500 dark:text-slate-400">Last 3 Months</p>
+<div class="flex items-center gap-1 text-red-500">
+<span class="material-symbols-outlined text-base">
+                arrow_downward
+              </span>
+<p class="text-sm font-bold">-5%</p>
+</div>
+</div>
+<div class="mt-6 h-48">
+<svg fill="none" height="100%" preserveAspectRatio="xMidYMax meet" viewBox="0 0 472 150" width="100%" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 109C18.1538 109 18.1538 21 36.3077 21C54.4615 21 54.4615 41 72.6154 41C90.7692 41 90.7692 93 108.923 93C127.077 93 127.077 33 145.231 33C163.385 33 163.385 101 181.538 101C199.692 101 199.692 61 217.846 61C236 61 236 45 254.154 45C272.308 45 272.308 121 290.462 121C308.615 121 308.615 149 326.769 149C344.923 149 344.923 1 363.077 1C381.231 1 381.231 81 399.385 81C417.538 81 417.538 129 435.692 129C453.846 129 453.846 25 472 25V149H0V109Z" fill="url(#paint0_linear_chart)"></path>
+<path d="M0 109C18.1538 109 18.1538 21 36.3077 21C54.4615 21 54.4615 41 72.6154 41C90.7692 41 90.7692 93 108.923 93C127.077 93 127.077 33 145.231 33C163.385 33 163.385 101 181.538 101C199.692 101 199.692 61 217.846 61C236 61 236 45 254.154 45C272.308 45 272.308 121 290.462 121C308.615 121 308.615 149 326.769 149C344.923 149 344.923 1 363.077 1C381.231 1 381.231 81 399.385 81C417.538 81 417.538 129 435.692 129C453.846 129 453.846 25 472 25" stroke="#13ec5b" stroke-linecap="round" stroke-width="3"></path>
+<defs>
+<linearGradient gradientUnits="userSpaceOnUse" id="paint0_linear_chart" x1="236" x2="236" y1="1" y2="149">
+<stop stop-color="#13ec5b" stop-opacity="0.3"></stop>
+<stop offset="1" stop-color="#13ec5b" stop-opacity="0"></stop>
+</linearGradient>
+</defs>
+</svg>
+</div>
+<div class="flex justify-around mt-2">
+<p class="text-xs font-bold text-slate-500 dark:text-slate-400">Jul</p>
+<p class="text-xs font-bold text-slate-500 dark:text-slate-400">Aug</p>
+<p class="text-xs font-bold text-slate-500 dark:text-slate-400">Sep</p>
+</div>
+</div>
+<h3 class="text-lg font-bold text-slate-800 dark:text-white mb-4">Timeline</h3>
+<div class="relative pl-8">
+<div class="absolute left-3 top-0 bottom-0 w-0.5 bg-primary/30"></div>
+<div class="relative mb-8">
+<div class="absolute -left-5 top-1.5 flex h-6 w-6 items-center justify-center rounded-full bg-primary/20 text-green-500">
+<span class="material-symbols-outlined text-base">arrow_upward</span>
+</div>
+<div class="pl-4">
+<p class="text-base font-medium text-slate-800 dark:text-white">Price Increased</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">$3.69</p>
+<p class="text-xs text-slate-400 dark:text-slate-500 mt-1">September 15, 2023</p>
+</div>
+</div>
+<div class="relative mb-8">
+<div class="absolute -left-5 top-1.5 flex h-6 w-6 items-center justify-center rounded-full bg-primary/20 text-red-500">
+<span class="material-symbols-outlined text-base">arrow_downward</span>
+</div>
+<div class="pl-4">
+<p class="text-base font-medium text-slate-800 dark:text-white">Price Decreased</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">$3.49</p>
+<p class="text-xs text-slate-400 dark:text-slate-500 mt-1">August 28, 2023</p>
+</div>
+</div>
+<div class="relative">
+<div class="absolute -left-5 top-1.5 flex h-6 w-6 items-center justify-center rounded-full bg-primary/20 text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined text-base">fiber_manual_record</span>
+</div>
+<div class="pl-4">
+<p class="text-base font-medium text-slate-800 dark:text-white">Initial Price</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">$3.59</p>
+<p class="text-xs text-slate-400 dark:text-slate-500 mt-1">July 1, 2023</p>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

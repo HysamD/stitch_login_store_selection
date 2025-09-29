@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Stitch Design</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: '#13ec5b',
+            'background-light': '#f6f8f6',
+            'background-dark': '#102216',
+          },
+          fontFamily: {
+            display: ['Manrope'],
+          },
+          borderRadius: {
+            DEFAULT: '0.25rem',
+            lg: '0.5rem',
+            xl: '0.75rem',
+            full: '9999px'
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-white">
+<div class="flex h-screen flex-col">
+<header class="sticky top-0 z-10 flex h-14 shrink-0 items-center justify-between border-b border-primary/20 bg-background-light px-4 dark:border-primary/30 dark:bg-background-dark">
+<button class="flex items-center justify-center">
+<span class="material-symbols-outlined text-gray-600 dark:text-gray-300"> arrow_back_ios_new </span>
+</button>
+<h1 class="text-base font-bold">Price Differences</h1>
+<button class="flex items-center justify-center">
+<span class="material-symbols-outlined text-gray-600 dark:text-gray-300"> filter_list </span>
+</button>
+</header>
+<main class="flex-1 overflow-y-auto px-3 py-2">
+<section class="mb-3">
+<div class="flex items-center space-x-2 rounded-full bg-gray-200 p-1 dark:bg-gray-700">
+<button class="flex-1 rounded-full bg-primary/20 px-3 py-1 text-center text-xs font-semibold text-primary-dark dark:bg-primary/30 dark:text-gray-100">All</button>
+<button class="flex-1 rounded-full px-3 py-1 text-center text-xs font-medium text-gray-500 dark:text-gray-400">Lower</button>
+<button class="flex-1 rounded-full px-3 py-1 text-center text-xs font-medium text-gray-500 dark:text-gray-400">Higher</button>
+</div>
+</section>
+<section>
+<div class="mb-2 flex items-center justify-between">
+<h2 class="text-xs font-semibold text-gray-500 dark:text-gray-400">Highlighted Items (3)</h2>
+</div>
+<div class="space-y-2">
+<div class="relative overflow-hidden rounded-lg border border-red-500/50 bg-white p-2.5 shadow-md dark:bg-gray-800">
+<div class="flex items-center gap-3">
+<div class="h-12 w-12 shrink-0 rounded-md bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAkOl_4mviuLHC3ejlLibgLG1EqCOrp2Q0rT9LmKG8YWEhXwrCWXISAdK-VBNkxL5_l02DKa0uWtwJndjVI5FAKRJFgps38X1c7QJuafc8oRz_nzffNKXzm1B8zZZkinUtGL1dWmjYQtcNAbusNd81R7o3OsJuhd4dXFIg5hLBPADi_E6yf7KGwQPYvCqLbWpCj-45t_HJCqzMWiCzlY2jc5nM_ckijLDkt88_GYoFitG4U_MAj3WFv12PxQ0QUIj8m8eLphQ42D5L3");'></div>
+<div class="flex-1">
+<div class="flex items-start justify-between">
+<div>
+<p class="font-semibold text-gray-900 dark:text-white">Product X</p>
+<p class="text-xs text-gray-500 dark:text-gray-400">Competitor A</p>
+</div>
+<span class="inline-flex items-center gap-1 rounded-md bg-red-100 px-2 py-0.5 text-xs font-semibold text-red-600 dark:bg-red-500/20 dark:text-red-400">
+<span class="material-symbols-outlined text-sm">arrow_downward</span>
+                    Lower
+                  </span>
+</div>
+<div class="mt-1 flex items-baseline gap-2">
+<p class="text-lg font-bold text-red-600 dark:text-red-400">$2.49</p>
+<p class="text-sm text-gray-500 line-through dark:text-gray-400">$2.99</p>
+</div>
+</div>
+</div>
+</div>
+<div class="relative overflow-hidden rounded-lg border border-gray-200 bg-white p-2.5 shadow-sm dark:border-gray-700 dark:bg-gray-800">
+<div class="flex items-center gap-3">
+<div class="h-12 w-12 shrink-0 rounded-md bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC9YuyCRHvwgtM5R8o-Mz6BDmnk7ac5iAdNTTY0v6TijjnSZIWpg-rU5KC8I-xyEfNdjtIytivcFV1n5oAjsalqkmAB5JcYyFpLVq6x5VqBX-1v8Ula8YSN96hV-4wFDmI6HsXpeKRJPSoEtrmohdP8bFSDJQum7T1kcpX4bV4_k9ynla2BfbQNdQj4TpP6vMIefj0pKGJ-H95GjezvguX78iP1vLH3v1Zm39gdombQTk0Zp6WOwnYV7b_AmUPYNlE6yxv2HyblZ0Jh");'></div>
+<div class="flex-1">
+<div class="flex items-start justify-between">
+<div>
+<p class="font-semibold text-gray-900 dark:text-white">Product Y</p>
+<p class="text-xs text-gray-500 dark:text-gray-400">Competitor B</p>
+</div>
+</div>
+<div class="mt-1 flex items-baseline gap-2">
+<p class="text-lg font-bold text-gray-800 dark:text-gray-100">$3.49</p>
+</div>
+</div>
+</div>
+</div>
+<div class="relative overflow-hidden rounded-lg border border-green-500/50 bg-white p-2.5 shadow-md dark:bg-gray-800">
+<div class="flex items-center gap-3">
+<div class="h-12 w-12 shrink-0 rounded-md bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBoKCfwy5Yha-8AMLaHgnfWyBsqMgX3HXE9SQ_5DSK6EjZLldcSacBlksP63ovWpuSiGgliEjiXacN3PirWDWqspXpI8uzwPMlkXR_Urg0ltxJmxkuxk8beeOWaFbLsBwClQT9CN-gZvE2_fsLHeVyp1xq-byr1WTJACw8ROOvdyijOTINOo7klG868YyWtZ45cjCGA9q-sLCdjULFaVODvFkng0nwhgpgBJQ216ngDPizgPOB1xZyJTmbSgEK0OWUiMyvxoRiat1sU");'></div>
+<div class="flex-1">
+<div class="flex items-start justify-between">
+<div>
+<p class="font-semibold text-gray-900 dark:text-white">Product Z</p>
+<p class="text-xs text-gray-500 dark:text-gray-400">Competitor C</p>
+</div>
+<span class="inline-flex items-center gap-1 rounded-md bg-green-100 px-2 py-0.5 text-xs font-semibold text-green-600 dark:bg-green-500/20 dark:text-green-400">
+<span class="material-symbols-outlined text-sm">arrow_upward</span>
+                    Higher
+                  </span>
+</div>
+<div class="mt-1 flex items-baseline gap-2">
+<p class="text-lg font-bold text-green-600 dark:text-green-400">$1.99</p>
+<p class="text-sm text-gray-500 line-through dark:text-gray-400">$1.79</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="sticky bottom-0 z-10 border-t border-primary/20 bg-background-light pt-2 dark:border-primary/30 dark:bg-background-dark">
+<nav class="flex justify-around">
+<a class="flex flex-col items-center gap-1 px-2 py-1 text-gray-500 dark:text-gray-400" href="#">
+<span class="material-symbols-outlined"> home </span>
+<span class="text-xs">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 px-2 py-1 text-gray-500 dark:text-gray-400" href="#">
+<span class="material-symbols-outlined"> barcode_scanner </span>
+<span class="text-xs">Products</span>
+</a>
+<a class="flex flex-col items-center gap-1 px-2 py-1 text-gray-500 dark:text-gray-400" href="#">
+<span class="material-symbols-outlined"> sell </span>
+<span class="text-xs">Promotions</span>
+</a>
+<a class="flex flex-col items-center gap-1 rounded-full bg-primary/20 px-4 py-1 text-primary dark:bg-primary/30" href="#">
+<span class="material-symbols-outlined"> bar_chart </span>
+<span class="text-xs font-bold">Reports</span>
+</a>
+</nav>
+<div class="h-3"></div>
+</footer>
+</div>
+
+</body></html>

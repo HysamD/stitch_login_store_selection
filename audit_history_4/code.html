@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Manrope%3Awght%40400%3B500%3B700%3B800" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#13ec5b",
+            "background-light": "#f6f8f6",
+            "background-dark": "#102216",
+          },
+          fontFamily: {
+            "display": ["Manrope"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="flex flex-col h-screen">
+<header class="sticky top-0 z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="flex items-center p-4">
+<button class="p-2 -ml-2">
+<span class="material-symbols-outlined text-gray-900 dark:text-white">close</span>
+</button>
+<h1 class="text-lg font-bold text-center flex-1 text-gray-900 dark:text-white">Filter Audits</h1>
+<button class="text-sm font-semibold text-primary">
+<span>Reset</span>
+</button>
+</div>
+</header>
+<main class="flex-grow p-4 space-y-6 overflow-y-auto">
+<div class="space-y-4">
+<h2 class="text-sm font-semibold text-gray-500 dark:text-gray-400 tracking-wider uppercase">Saved Presets</h2>
+<div class="grid grid-cols-2 gap-3">
+<button class="flex items-center justify-center gap-2 py-2 px-3 rounded-lg border border-primary bg-primary/10 text-primary font-semibold">
+<span class="material-symbols-outlined text-base">star</span>
+<span>Q1 - John Doe</span>
+</button>
+<button class="flex items-center justify-center gap-2 py-2 px-3 rounded-lg border border-gray-300 dark:border-gray-700 text-gray-700 dark:text-gray-300 font-medium">
+<span>Last Month</span>
+</button>
+<button class="flex items-center justify-center gap-2 py-2 px-3 rounded-lg border border-gray-300 dark:border-gray-700 text-gray-700 dark:text-gray-300 font-medium">
+<span>My Stores</span>
+</button>
+</div>
+</div>
+<div class="space-y-4">
+<h2 class="text-sm font-semibold text-gray-500 dark:text-gray-400 tracking-wider uppercase">Date Range</h2>
+<div class="flex space-x-4">
+<div class="flex-1">
+<label class="block text-sm font-medium text-gray-700 dark:text-gray-300" for="start-date">Start Date</label>
+<div class="mt-1 relative rounded-lg shadow-sm">
+<input class="w-full bg-white dark:bg-gray-800 border-gray-300 dark:border-gray-700 rounded-lg pl-3 pr-10 py-2 text-left cursor-default focus:outline-none focus:ring-1 focus:ring-primary focus:border-primary sm:text-sm" id="start-date" type="text" value="Mar 1, 2024"/>
+<span class="absolute inset-y-0 right-0 flex items-center pr-2 pointer-events-none">
+<span class="material-symbols-outlined text-gray-400">calendar_today</span>
+</span>
+</div>
+</div>
+<div class="flex-1">
+<label class="block text-sm font-medium text-gray-700 dark:text-gray-300" for="end-date">End Date</label>
+<div class="mt-1 relative rounded-lg shadow-sm">
+<input class="w-full bg-white dark:bg-gray-800 border-gray-300 dark:border-gray-700 rounded-lg pl-3 pr-10 py-2 text-left cursor-default focus:outline-none focus:ring-1 focus:ring-primary focus:border-primary sm:text-sm" id="end-date" type="text" value="Mar 15, 2024"/>
+<span class="absolute inset-y-0 right-0 flex items-center pr-2 pointer-events-none">
+<span class="material-symbols-outlined text-gray-400">calendar_today</span>
+</span>
+</div>
+</div>
+</div>
+</div>
+<div class="space-y-4">
+<h2 class="text-sm font-semibold text-gray-500 dark:text-gray-400 tracking-wider uppercase">Store</h2>
+<div class="relative">
+<button class="w-full bg-white dark:bg-gray-800 border border-gray-300 dark:border-gray-700 rounded-lg pl-3 pr-10 py-2 text-left cursor-default focus:outline-none focus:ring-1 focus:ring-primary focus:border-primary sm:text-sm flex justify-between items-center">
+<span class="block truncate">All Stores</span>
+<span class="material-symbols-outlined text-gray-400">unfold_more</span>
+</button>
+</div>
+</div>
+<div class="space-y-4">
+<h2 class="text-sm font-semibold text-gray-500 dark:text-gray-400 tracking-wider uppercase">Representative</h2>
+<div class="relative">
+<button class="w-full bg-white dark:bg-gray-800 border border-gray-300 dark:border-gray-700 rounded-lg pl-3 pr-10 py-2 text-left cursor-default focus:outline-none focus:ring-1 focus:ring-primary focus:border-primary sm:text-sm flex justify-between items-center">
+<span class="block truncate">John Doe</span>
+<span class="material-symbols-outlined text-gray-400">unfold_more</span>
+</button>
+</div>
+</div>
+</main>
+<footer class="p-4 bg-background-light dark:bg-background-dark border-t border-gray-200 dark:border-gray-800 space-y-4">
+<button class="w-full py-2 px-4 rounded-lg text-primary border border-primary font-semibold flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">add</span>
+<span>Save Current Filters as New Preset</span>
+</button>
+<button class="w-full bg-primary text-gray-900 font-bold py-3 px-4 rounded-lg shadow-lg">Apply Filters</button>
+</footer>
+</div>
+
+</body></html>

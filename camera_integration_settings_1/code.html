@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Camera Integration Settings</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+    :root {
+      --primary-color: #13ec5b;
+      --background-light: #f6f8f6;
+      --text-primary: #1F2937;
+      --text-secondary: #6B7280;
+      --border-color: #E5E7EB;
+    }
+    body {
+      min-height: max(884px, 100dvh);
+      font-family: 'Manrope', sans-serif;
+      background-color: var(--background-light);
+      color: var(--text-primary);
+    }
+    .slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 24px;
+      height: 24px;
+      background: var(--primary-color);
+      border: 4px solid white;
+      border-radius: 50%;
+      cursor: pointer;
+      box-shadow: 0 0 5px rgba(0,0,0,0.2);
+    }
+    .slider::-moz-range-thumb {
+      width: 24px;
+      height: 24px;
+      background: var(--primary-color);
+      border: 4px solid white;
+      border-radius: 50%;
+      cursor: pointer;
+      box-shadow: 0 0 5px rgba(0,0,0,0.2);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light">
+<div class="flex flex-col h-screen justify-between">
+<main class="flex-grow">
+<header class="flex items-center p-4 border-b border-border-color">
+<button>
+<span class="material-symbols-outlined text-text-primary">arrow_back_ios_new</span>
+</button>
+<h1 class="text-lg font-bold flex-1 text-center pr-6">Camera Integration</h1>
+</header>
+<div class="p-6 space-y-8">
+<div>
+<h2 class="text-base font-semibold text-text-secondary mb-4">Photo Quality</h2>
+<div class="bg-white rounded-xl shadow-sm p-4">
+<div class="flex justify-between items-center mb-2">
+<span class="text-sm font-medium text-text-secondary">Compression</span>
+<span class="text-sm font-bold text-text-primary">80%</span>
+</div>
+<div class="relative w-full">
+<input class="w-full h-2 bg-gray-200 rounded-full appearance-none slider" max="100" min="0" style="--thumb-color: var(--primary-color); background: linear-gradient(to right, var(--primary-color) 0%, var(--primary-color) 80%, #E5E7EB 80%, #E5E7EB 100%);" type="range" value="80"/>
+</div>
+<div class="flex justify-between text-xs text-text-secondary mt-2">
+<span>Low</span>
+<span>High</span>
+</div>
+</div>
+</div>
+<div>
+<h2 class="text-base font-semibold text-text-secondary mb-4">Permissions</h2>
+<div class="bg-white rounded-xl shadow-sm divide-y divide-border-color">
+<div class="flex items-center justify-between p-4">
+<span class="text-base font-medium text-text-primary">Camera Access</span>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-gray-200 rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-0.5 after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-[var(--primary-color)]"></div>
+</label>
+</div>
+<div class="flex items-center justify-between p-4">
+<span class="text-base font-medium text-text-primary">Gallery Access</span>
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-gray-200 rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-0.5 after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-[var(--primary-color)]"></div>
+</label>
+</div>
+</div>
+</div>
+</div>
+</main>
+<footer class="bg-white border-t border-border-color">
+<nav class="flex justify-around py-2 px-4">
+<a class="flex flex-col items-center justify-center gap-1 text-text-secondary w-1/5" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-xs font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-text-secondary w-1/5" href="#">
+<span class="material-symbols-outlined">inventory_2</span>
+<span class="text-xs font-medium">Audits</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-text-secondary w-1/5" href="#">
+<span class="material-symbols-outlined">camera_alt</span>
+<span class="text-xs font-medium">Capture</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-text-secondary w-1/5" href="#">
+<span class="material-symbols-outlined">bar_chart</span>
+<span class="text-xs font-medium">Reports</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-[var(--primary-color)] w-1/5" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="text-xs font-medium">Settings</span>
+</a>
+</nav>
+<div class="pb-safe-area-inset-bottom"></div>
+</footer>
+</div>
+
+</body></html>

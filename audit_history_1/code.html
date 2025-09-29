@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Manrope%3Awght%40400%3B500%3B700%3B800" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#13ec5b",
+            "background-light": "#f6f8f6",
+            "background-dark": "#102216",
+          },
+          fontFamily: {
+            "display": ["Manrope"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="flex flex-col h-screen">
+<header class="flex items-center justify-between p-4 bg-background-light dark:bg-background-dark/80 backdrop-blur-sm sticky top-0 z-10">
+<button class="p-2 -ml-2">
+<span class="material-symbols-outlined text-gray-900 dark:text-white">arrow_back</span>
+</button>
+<h1 class="text-lg font-bold text-gray-900 dark:text-white">Audit History</h1>
+<button class="p-2 -mr-2">
+<span class="material-symbols-outlined text-gray-900 dark:text-white">filter_list</span>
+</button>
+</header>
+<main class="flex-grow overflow-y-auto">
+<div class="p-4 space-y-3">
+<div class="flex gap-2 overflow-x-auto pb-2 -mx-4 px-4">
+<button class="flex items-center justify-center gap-1.5 py-1.5 px-3 rounded-full border border-primary bg-primary/10 text-primary font-semibold text-sm whitespace-nowrap">
+<span class="material-symbols-outlined text-base">star</span>
+<span>Q1 - John Doe</span>
+</button>
+<button class="flex items-center justify-center gap-1.5 py-1.5 px-3 rounded-full border border-gray-300 dark:border-gray-700 text-gray-700 dark:text-gray-300 font-medium text-sm whitespace-nowrap">
+<span>Last Month</span>
+</button>
+<button class="flex items-center justify-center gap-1.5 py-1.5 px-3 rounded-full border border-gray-300 dark:border-gray-700 text-gray-700 dark:text-gray-300 font-medium text-sm whitespace-nowrap">
+<span>My Stores</span>
+</button>
+<button class="flex items-center justify-center gap-1.5 py-1.5 px-3 rounded-full border border-gray-300 dark:border-gray-700 text-gray-700 dark:text-gray-300 font-medium text-sm whitespace-nowrap">
+<span>Competitor Audit</span>
+</button>
+</div>
+<div class="space-y-3">
+<div class="bg-white dark:bg-gray-800/50 rounded-xl p-3">
+<div class="flex items-start justify-between">
+<div class="flex items-start gap-3">
+<div class="bg-primary/10 p-2 rounded-lg">
+<span class="material-symbols-outlined text-primary text-2xl">store</span>
+</div>
+<div>
+<p class="font-bold text-gray-900 dark:text-white">Walmart Supercenter #212</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Mar 15, 2024 - John Doe</p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<div class="flex items-center gap-1 text-primary">
+<span class="font-bold">98%</span>
+<span class="material-symbols-outlined text-lg">trending_up</span>
+</div>
+<span class="material-symbols-outlined text-gray-400 dark:text-gray-500">chevron_right</span>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-gray-800/50 rounded-xl p-3">
+<div class="flex items-start justify-between">
+<div class="flex items-start gap-3">
+<div class="bg-primary/10 p-2 rounded-lg">
+<span class="material-symbols-outlined text-primary text-2xl">store</span>
+</div>
+<div>
+<p class="font-bold text-gray-900 dark:text-white">Target #451</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Mar 14, 2024 - John Doe</p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<div class="flex items-center gap-1 text-primary">
+<span class="font-bold">95%</span>
+<span class="material-symbols-outlined text-lg">trending_up</span>
+</div>
+<span class="material-symbols-outlined text-gray-400 dark:text-gray-500">chevron_right</span>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-gray-800/50 rounded-xl p-3">
+<div class="flex items-start justify-between">
+<div class="flex items-start gap-3">
+<div class="bg-primary/10 p-2 rounded-lg">
+<span class="material-symbols-outlined text-primary text-2xl">store</span>
+</div>
+<div>
+<p class="font-bold text-gray-900 dark:text-white">Costco #789</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Mar 12, 2024 - John Doe</p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<div class="flex items-center gap-1 text-red-500">
+<span class="font-bold">82%</span>
+<span class="material-symbols-outlined text-lg">trending_down</span>
+</div>
+<span class="material-symbols-outlined text-gray-400 dark:text-gray-500">chevron_right</span>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-gray-800/50 rounded-xl p-3">
+<div class="flex items-start justify-between">
+<div class="flex items-start gap-3">
+<div class="bg-primary/10 p-2 rounded-lg">
+<span class="material-symbols-outlined text-primary text-2xl">store</span>
+</div>
+<div>
+<p class="font-bold text-gray-900 dark:text-white">Kroger #334</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Mar 11, 2024 - John Doe</p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<div class="flex items-center gap-1 text-primary">
+<span class="font-bold">91%</span>
+<span class="material-symbols-outlined text-lg">trending_up</span>
+</div>
+<span class="material-symbols-outlined text-gray-400 dark:text-gray-500">chevron_right</span>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-gray-800/50 rounded-xl p-3">
+<div class="flex items-start justify-between">
+<div class="flex items-start gap-3">
+<div class="bg-primary/10 p-2 rounded-lg">
+<span class="material-symbols-outlined text-primary text-2xl">store</span>
+</div>
+<div>
+<p class="font-bold text-gray-900 dark:text-white">Walmart Supercenter #212</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Mar 8, 2024 - Jane Smith</p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<div class="flex items-center gap-1 text-primary">
+<span class="font-bold">96%</span>
+<span class="material-symbols-outlined text-lg">trending_up</span>
+</div>
+<span class="material-symbols-outlined text-gray-400 dark:text-gray-500">chevron_right</span>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-gray-800/50 rounded-xl p-3">
+<div class="flex items-start justify-between">
+<div class="flex items-start gap-3">
+<div class="bg-primary/10 p-2 rounded-lg">
+<span class="material-symbols-outlined text-primary text-2xl">store</span>
+</div>
+<div>
+<p class="font-bold text-gray-900 dark:text-white">Target #451</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Mar 7, 2024 - Jane Smith</p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<div class="flex items-center gap-1 text-yellow-500">
+<span class="font-bold">88%</span>
+<span class="material-symbols-outlined text-lg">trending_flat</span>
+</div>
+<span class="material-symbols-outlined text-gray-400 dark:text-gray-500">chevron_right</span>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-gray-800/50 rounded-xl p-3">
+<div class="flex items-start justify-between">
+<div class="flex items-start gap-3">
+<div class="bg-primary/10 p-2 rounded-lg">
+<span class="material-symbols-outlined text-primary text-2xl">store</span>
+</div>
+<div>
+<p class="font-bold text-gray-900 dark:text-white">Costco #789</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Mar 5, 2024 - John Doe</p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<div class="flex items-center gap-1 text-primary">
+<span class="font-bold">93%</span>
+<span class="material-symbols-outlined text-lg">trending_up</span>
+</div>
+<span class="material-symbols-outlined text-gray-400 dark:text-gray-500">chevron_right</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>
